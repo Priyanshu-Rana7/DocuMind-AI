@@ -1,0 +1,98 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+backend/backend/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.*
+!.env.example
+*.env
+.vercel/
+*.pem
+*.key
+*.crt
+
+# ===========================
+# Python Build
+# ===========================
+build/
+dist/
+
+# ===========================
+# Backend Uploads
+# ===========================
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# ===========================
+# Logs
+# ===========================
+logs/
+*.log
+
+# ===========================
+# SQLite
+# ===========================
+*.db
+*.sqlite3
+*.sqlite
+*.db-journal
+
+# ===========================
+# Node
+# ===========================
+frontend/node_modules/
+frontend/dist/
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/
+
+# ===========================
+# JetBrains
+# ===========================
+.idea/
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Misc
+# ===========================
+coverage/
+
+# Local AI/OCR caches and generated artifacts
+backend/easyocr-models/
+backend/user-home/
+*.bak
+*.tmp
+*.swp
+
+# Local tooling
+.python-version
+.ruff_cache/
+.hypothesis/
